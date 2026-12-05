@@ -1,0 +1,31 @@
+<!-- handle events like onclick,onsubmit,pnmouseover -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Events</title>
+</head>
+<body>
+    <h2 onmouseover="changeText(this)">
+    Move mouse over this heading
+    </h2>
+    <button onclick="showMessage()">
+    Click Me
+    </button>
+    <br><br>
+    <form onsubmit="submitForm()">
+    <input type="text" placeholder="Enter your name" required>
+    <input type="submit" value="Submit">
+    </form>
+    <script>
+        function showMessage() {
+            alert("Button was clicked!");
+        }
+        function changeText(element) {
+            element.innerHTML = "Mouse is over the heading!";
+        }
+        function submitForm() {
+            alert("Form submitted!");
+        }
+    </script>
+</body>
+</html>

@@ -7,7 +7,7 @@ body {
 }
 .box {
     background: green;
-    padding: 40pt;
+    padding: 40px;
     margin: 10px;
     flex: 1;
 }
